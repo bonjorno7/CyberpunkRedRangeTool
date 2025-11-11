@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://d5lbbpd4tpdc"]
+
+[ext_resource type="Script" uid="uid://b7x3uaqq3ee1p" path="res://minesweeper.gd" id="1_1jydy"]
+
+[node name="Minesweeper" type="Node2D"]
+script = ExtResource("1_1jydy")
+
+[node name="Camera2D" type="Camera2D" parent="."]
