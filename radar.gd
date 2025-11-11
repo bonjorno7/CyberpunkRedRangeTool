@@ -1,6 +1,6 @@
 extends ColorRect
 
-const CELL_FULL = 40.0
+const CELL_FULL = 50.0
 const CELL_HALF = CELL_FULL / 2.0
 
 const EDGES = [7, 13, 25, 49, 97, 193, 385, 769]
